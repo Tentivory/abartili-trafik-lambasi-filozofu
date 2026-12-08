@@ -7,7 +7,7 @@ import random
 
 renkler = {
     "KIRMIZI": "Dur! Hayat da böyle, her şey kırmızıda takılı kalır.",
-    "SARİ": "Hazır ol, ama asla hazır değilsin. Sarı, kararsızlığın rengidir.",
+    "SARI": "Hazır ol, ama asla hazır değilsin. Sarı, kararsızlığın rengidir.",
     "YEŞİL": "Geç! Ama nereye? Yeşil ışık yalan söyler, her geçiş bir yanılgıdır."
 }
 
